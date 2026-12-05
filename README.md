@@ -32,14 +32,14 @@ Built for **minecraft resource pack mods** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[minpacmodhm.moltora.com](https://minpacmodhm.moltora.com/)** |
-| **Full URL** | `https://minpacmodhm.moltora.com/` |
+| **Direct link** | **[minpacmodhm.agikol.xyz](https://minpacmodhm.agikol.xyz/)** |
+| **Full URL** | `https://minpacmodhm.agikol.xyz/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[minpacmodhm.moltora.com](https://minpacmodhm.moltora.com/)** in your browser
+1. Open **[minpacmodhm.agikol.xyz](https://minpacmodhm.agikol.xyz/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
